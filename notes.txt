@@ -1,0 +1,30 @@
+Git Notes - Week 7
+
+git init
+- Initializes a new Git repository in your folder.
+- Creates a .git folder to track changes.
+
+git add
+- Stages files to include in your next commit.
+- Example: git add hello.py
+- To add all files: git add .
+
+git commit
+- Saves a snapshot of staged files (a version of your project).
+- Example: git commit -m "Initial commit with Python file and notes"
+
+git remote add origin
+- Connects local repository to a GitHub repository.
+- Example: git remote add origin https://github.com/YOURUSERNAME/week7_git_basics.git
+
+git push
+- Sends local commits to GitHub.
+- Example: git push -u origin main
+
+git status
+- Shows which files are staged, modified, or untracked.
+- Example: git status
+
+git log
+- Shows history of commits.
+- Example: git log
